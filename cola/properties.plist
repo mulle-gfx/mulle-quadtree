@@ -8,9 +8,8 @@
       name="mulle-quadtree";
       user="mulle-gfx";
       repo="mulle-quadtree";
-      homepage="https://github.com/MulleUI/mulle-quadtree";
+      homepage="https://github.com/mulle-gfx/mulle-quadtree";
       license="UNLICENSED";
-      version="1.1.1";
    };
    dependencies =
    (
