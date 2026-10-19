@@ -16,6 +16,6 @@
       "src/reflect/_mulle-quadtree-provide.h"
    ],
    "dependencies" : {
-      "MulleUI/mulle-geometry": "*"
+      "mulle-gfx/mulle-geometry": "*"
    }
 }

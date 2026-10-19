@@ -18,7 +18,7 @@
 <!-- mulle&#45;geometry -->
 <g id="node2" class="node">
 <title>mulle&#45;geometry</title>
-<g id="a_node2"><a xlink:href="https://github.com/MulleUI/mulle-geometry" xlink:title="mulle&#45;geometry">
+<g id="a_node2"><a xlink:href="https://github.com/mulle-gfx/mulle-geometry" xlink:title="mulle&#45;geometry">
 <polygon fill="lightgrey" stroke="black" points="128.5,-36 0,-36 0,0 128.5,0 128.5,-36"/>
 <text xml:space="preserve" text-anchor="middle" x="64.25" y="-13.32" font-family="Times,serif" font-size="14.00">mulle&#45;geometry</text>
 </a>
