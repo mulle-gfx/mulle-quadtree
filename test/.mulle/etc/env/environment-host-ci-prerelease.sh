@@ -34,3 +34,21 @@ export MULLE__GEOMETRY_URL="https://github.com/mulle-gfx/mulle-geometry.git"
 export MULLE__GEOMETRY_BRANCH="prerelease"
 
 
+#
+# mulle-quadtree nodetype: ${MULLE__QUADTREE_NODETYPE:-tar}
+#
+export MULLE__QUADTREE_NODETYPE="git"
+
+
+#
+# mulle-quadtree url: ${MULLE__QUADTREE_URL:-https://github.com/mulle-gfx/mulle-quadtree/archive/latest.tar.gz}
+#
+export MULLE__QUADTREE_URL="https://github.com/mulle-gfx/mulle-quadtree.git"
+
+
+#
+# mulle-quadtree branch: ${MULLE__QUADTREE_BRANCH}
+#
+export MULLE__QUADTREE_BRANCH="prerelease"
+
+
