@@ -1,6 +1,8 @@
 ### 1.1.1
 
 
+
+
 * document FetchContent-based integration, pulling in stdthreads, pthread, mulle-core and mulle-geometry
 * show `mulle-sde add github:mulle-gfx/mulle-quadtree` as the managed alternative
 * update manual install instructions to use ``MULLE_SDK_PATH`/`PREFIX_DIR`` and the latest tar/zip archives
