@@ -1,3 +1,19 @@
+### 1.1.2
+
+
+
+
+* document FetchContent-based integration, pulling in stdthreads, pthread, mulle-core and mulle-geometry
+* show `mulle-sde add github:mulle-gfx/mulle-quadtree` as the managed alternative
+* update manual install instructions to use ``MULLE_SDK_PATH`/`PREFIX_DIR`` and the latest tar/zip archives
+
+
+
+* Explain that mulle-quadtree is a component of the mulle-gfx library and is usually not installed individually
+* Add mulle-sde and clib instructions for adding the sources as an individual component
+* Remove the cmake FetchContent subproject section
+* Update the cmake install example to use a simplified prefix configuration
+
 ### 1.1.1
 
 

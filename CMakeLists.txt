@@ -1,6 +1,6 @@
 cmake_minimum_required( VERSION 3.15)
 
-project( mulle-quadtree VERSION 1.1.1 LANGUAGES C)
+project( mulle-quadtree VERSION 1.1.2 LANGUAGES C)
 
 #
 # Turn a "Library" into an "Executable"
